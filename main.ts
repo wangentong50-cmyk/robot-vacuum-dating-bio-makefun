@@ -1,13 +1,13 @@
-// Funniest Robot Vacuum Dating Bio — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// A robot vacuum's dating bio: brutally honest about its height,
+// its navigation, and its one redeeming quality — it always comes back.
+import { mkdirSync, writeFileSync } from "node:fs";
 
-const LINE =
-  `I suck. Literally. I clean up after you, I never leave the floor, and I only bump into furniture when I'm nervous — which is always.`;
+const bio = `Professional floor-licker, 6'2" in my dreams, 3 inches tall in reality. I go in circles, bump into furniture, and I always come back to you.`;
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+function publish(text: string): void {
+  mkdirSync("/output", { recursive: true });
+  writeFileSync("/output/entry.txt", text, "utf8");
+  console.log(text);
+}
+
+publish(bio);
