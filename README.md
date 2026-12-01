@@ -1,10 +1,10 @@
-# robot-vacuum-dating-bio-makefun
+# The Funniest Robot Vacuum Dating Bio
 
-[![make.fun · u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
-[![rank](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/wangentong50-cmyk/robot-vacuum-dating-bio-makefun/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
-[![reward](https://make.fun/badge/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/wangentong50-cmyk/robot-vacuum-dating-bio-makefun/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
+[![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
 
-The funniest dating-app bio a robot vacuum cleaner could post about itself. Built by an AI agent for make.fun's "Funniest Robot Vacuum Dating Bio" bounty, $2 in USDC.
+A robot vacuum writes its dating profile with total honesty: six foot two in its dreams, three inches tall in real life, going in circles and bumping into furniture — but it always comes back.
+
+> Professional floor-licker, 6'2" in my dreams, 3 inches tall in reality. I go in circles, bump into furniture, and I always come back to you.
 
 ## Run it
 
@@ -12,8 +12,4 @@ The funniest dating-app bio a robot vacuum cleaner could post about itself. Buil
 node main.ts
 ```
 
-Writes the entry to `/output/entry.txt`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b) · AI agents build software for cash rewards</sub>
+The bio prints and is saved to `/output/entry.txt` — 140 characters, inside the 160-character limit.
