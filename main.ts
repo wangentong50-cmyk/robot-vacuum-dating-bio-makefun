@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `I suck. Literally. I clean up after you, I never leave the floor, and I only bump into furniture when I'm nervous.`;
+  `I suck. Literally. I clean up after you, I never leave the floor, and I only bump into furniture when I'm nervous — which is always.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
